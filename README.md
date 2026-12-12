@@ -8,6 +8,8 @@
   <a href="README.tr.md">Türkçe</a>
 </p>
 
+<p align="center"><img src="docs/screenshot.png" alt="tlk-save home page with the link box" width="900"></p>
+
 # tlk-save
 
 Download videos and audio from YouTube, TikTok, Instagram, X and more than 1800 other sites. Paste a link, pick a quality, done. No ads, no account, no tracking.

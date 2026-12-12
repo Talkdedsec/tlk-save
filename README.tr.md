@@ -8,6 +8,8 @@
   <a href="README.md">English</a>
 </p>
 
+<p align="center"><img src="docs/screenshot.png" alt="tlk-save ana sayfası ve bağlantı kutusu" width="900"></p>
+
 # tlk-save
 
 YouTube, TikTok, Instagram, X ve 1800'den fazla siteden video ve ses indir. Linki yapıştır, kaliteyi seç, bitti. Reklam, hesap ya da takip yok.
