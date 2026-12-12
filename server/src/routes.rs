@@ -392,12 +392,11 @@ async fn job_file(
         .file_name()
         .map_or_else(|| "download".into(), |n| n.to_string_lossy().into_owned());
 
-    let response = ServeFile::new_with_mime(&path, &mime_for(&name).parse().expect("static mime"))
-        .oneshot(request)
-        .await
-        .map_err(|err| {
-            ApiError::new("failed", StatusCode::INTERNAL_SERVER_ERROR).with_detail(err.to_string())
-        })?;
+    // ServeFile's error type is Infallible, so only the Ok arm can happen.
+    let Ok(response) =
+        ServeFile::new_with_mime(&path, &mime_for(&name).parse().expect("static mime"))
+            .oneshot(request)
+            .await;
     let (mut parts, body) = response.into_parts();
     parts
         .headers
